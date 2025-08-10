@@ -1,0 +1,33 @@
+{
+  "name": "shijiang-marketplace",
+  "version": "1.0.0",
+  "description": "ShiJang - AI-powered marketplace app for listing items in seconds",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve": "vite preview --port 3000"
+  },
+  "keywords": [
+    "marketplace",
+    "ai",
+    "selling",
+    "e-commerce",
+    "mobile-app"
+  ],
+  "author": "ShiJang Team",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.0.0"
+  },
+  "dependencies": {
+    "@cloudinary/react": "^1.14.3",
+    "@cloudinary/url-gen": "^1.21.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "firebase": "^12.1.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-router-dom": "^7.8.0"
+  }
+}
